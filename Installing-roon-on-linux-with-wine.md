@@ -10,6 +10,8 @@ There are some advantages to installing the windows version over installing it o
 
 After the installation you should have a working roon remote, server and endpoint. The main interest would be the remote (I think most roon users will run a separate roon core). Server and endpoint of the full version are not tested yet, but should also work.
 
+![Roon on Linux Screenshot](https://github.com/florib779/Roon/blob/master/screenshot.jpg)
+
 
 Roon remote was tested under the following distributions:
 * [Arch Linux LXDE desktop](#instructions-for-arch-based-distributions)
@@ -45,7 +47,7 @@ Roon remote was tested under the following distributions:
 
 To launch it via Roon's desktop icon right click on it and paste in the above line in the Command entry dialogue (see screenshot below):
 
-![](https://community.roonlabs.com/uploads/default/original/3X/d/0/d0304d42c81fca299ccd6caabdedc7f5c1f4dc90.png)
+![](https://github.com/florib779/Roon/blob/master/menu_edit_arch_linux.png)
 
 ## Instructions for ubuntu based distributions (roon 64 bit)
 
