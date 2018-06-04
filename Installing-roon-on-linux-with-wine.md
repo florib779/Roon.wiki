@@ -118,7 +118,7 @@ The following instructions are for ubuntu based distributions only (debian could
     1. `env WINEPREFIX=/home/user/WinRoon WINEARCH=win32 wine wineboot`
 1. Open the configuration of wine and choose “Windows 7”:
     1. `env WINEPREFIX=/home/user/WinRoon winecfg`
-1. [http://download.roonlabs.com/builds/RoonInstaller.exe Download] roon 32bit version.
+1. [Download](http://download.roonlabs.com/builds/RoonInstaller.exe) roon 32bit version.
 1. Choose your created wine environment and install roon from your Download-Folder:
     1. `env WINEPREFIX=/home/user/WinRoon wine /home/user/Download-Folder/RoonInstaller.exe`
 1. Install .net from Microsoft (a dependency of roon):
