@@ -90,7 +90,7 @@ WantedBy=multi-user.target
 
 ### Local Repos
 
-Since v0.7.0 of "roon-extension-manager" it’s possible to create local repositories for extensions which are not in the official repository.
+Since v0.7.0 of [roon-extension-manager](https://github.com/TheAppgineer/roon-extension-manager) it’s possible to create local repositories for extensions which are not in the official repository.
 1.  `mkdir ~/.RoonExtensions/lib/repos`
 1.  `cd ~/.RoonExtensions/lib/repos`
 1.  `touch package.json`
