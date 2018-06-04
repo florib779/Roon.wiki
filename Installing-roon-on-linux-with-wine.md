@@ -7,6 +7,7 @@ There are some advantages to installing the windows version over installing it o
 * Export your music to a excel file
 * Adding convolution files
 * Editing with keyboard and mouse
+* Bigger Screen
 
 After the installation you should have a working roon remote, server and endpoint. The main interest would be the remote (I think most roon users will run a separate roon core). Server and endpoint of the full version are not tested yet, but should also work.
 
