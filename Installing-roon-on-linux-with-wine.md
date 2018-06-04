@@ -4,7 +4,7 @@
 
 There are some advantages to installing the windows version over installing it on portable Android or Apple devices:
 * Export your music files with the roon provided metadata
-* Export your music to a excel file
+* Export your music library to an excel file
 * Adding convolution files
 * Editing with keyboard and mouse
 * Bigger Screen
