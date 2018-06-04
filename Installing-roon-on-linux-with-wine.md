@@ -27,7 +27,7 @@ Roon remote was tested under the following distributions:
 * Thanks to evand who added the Arch Linux instructions (which I adjusted a bit to make the document more consistent).
 * Roon requires OpenGL 3.0 to run the remote ui. Maybe you have to install some graphic drivers.
 * Replace `user` everywhere with your username on your machine.
-* Uninstall all previous versions of wine and any packages depend on it. Also delete or rename your wine folder if exists: /home/user/.wine (should not be really necessary, because you will create a new wine folder).
+* Uninstall all previous versions of wine and any packages depend on it. Also delete or rename your wine folder if exists: `/home/user/.wine` (should not be really necessary, because you will create a new wine folder).
 
 ## Instructions for Arch based distributions
 1. Ensure 32 bit libraries are enabled:
