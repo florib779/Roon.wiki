@@ -15,7 +15,7 @@ After the installation you should have a working roon remote, server and endpoin
 
 
 Roon remote was tested under the following distributions:
-* [Arch Linux LXDE desktop](#instructions-for-arch-based-distributions)
+* [Arch Linux LXDE desktop/Manjaro KDE desktop](#instructions-for-arch-based-distributions)
 * Debian Buster XFCE 4.12 desktop
 * Fedora 27 Gnome desktop
 * [Linux Mint 18.3 Cinnamon desktop (roon 64 bit)](#instructions-for-ubuntu-based-distributions-roon-64-bit)
@@ -32,8 +32,6 @@ Roon remote was tested under the following distributions:
 ## Instructions for Arch based distributions
 1. Ensure 32 bit libraries are enabled:
     1. https://wiki.archlinux.org/index.php/multilib
-1. Create a directory:
-    1. `mkdir /home/user/WinRoon`
 1. Create the Wine instance:
     1. `env WINEPREFIX=/home/user/WinRoon WINEARCH=win32 wine wineboot`
 1. Set the Windows version to Win7:
