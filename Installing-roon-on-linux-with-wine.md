@@ -15,7 +15,7 @@ After the installation you should have a working roon remote, server and endpoin
 
 
 Roon remote was tested under the following distributions:
-* [Arch Linux LXDE desktop/Manjaro KDE desktop](#instructions-for-arch-based-distributions)
+* [Arch Linux LXDE desktop / Manjaro KDE desktop](#instructions-for-arch-based-distributions)
 * Debian Buster XFCE 4.12 desktop
 * Fedora 27 Gnome desktop
 * [Linux Mint 18.3 Cinnamon desktop (roon 64 bit)](#instructions-for-ubuntu-based-distributions-roon-64-bit)
