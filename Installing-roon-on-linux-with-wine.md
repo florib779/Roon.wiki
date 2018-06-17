@@ -48,7 +48,7 @@ To launch it via Roon's desktop icon right click on it and paste in the above li
 
 ![](https://github.com/florib779/Roon/blob/master/menu_edit_arch_linux.png)
 
-## Instructions for ubuntu based distributions (roon 64 bit)
+## Instructions for Ubuntu based distributions (roon 64 bit)
 
 The following instructions are for ubuntu based distributions only (debian could be working too).
 1. If your system is 64 bit, enable 32 bit architecture:
@@ -99,7 +99,7 @@ Icon=93CE_Roon.0
 StartupWMClass=roon.exe
 ```
 
-## Instructions for ubuntu based distributions (roon 32 bit)
+## Instructions for Ubuntu based distributions (roon 32 bit)
 
 The following instructions are for ubuntu based distributions only (debian could be working too).
 1. If your system is 64 bit, enable 32 bit architecture:
