@@ -126,7 +126,7 @@ The following instructions are for Ubuntu based distributions only (Debian could
       1. Installation process will take a while and there will be installed a lot of things. I had to restart the installation after manually downloading some dependencies to the wine temp-folder.
 1. Start your Roon installation (replace **user** with your user name):
     1. `env WINEPREFIX=~/WinRoon wine ~/WinRoon/drive_c/users/user/Local\ Settings/Application\ Data/Roon/Application/Roon.exe`
-1. After installation you should create or edit the start menu entry. After installation you should create or edit the start menu entry. The shortcut created by the first installation of Roon will not work after future updates of Roon.
+1. After installation you should create or edit the start menu entry. The shortcut created by the first installation of Roon will not work after future updates of Roon.
     1. `~/.local/share/applications/wine/Programs/Roon.desktop` (should be right for Ubuntu based distributions).
 
 
