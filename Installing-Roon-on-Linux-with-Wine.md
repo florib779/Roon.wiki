@@ -86,13 +86,13 @@ The following instructions are for Ubuntu based distributions only (Debian could
 
 Name=Roon
 
-Exec=env WINEPREFIX="~/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix ~/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
+Exec=env WINEPREFIX="/home/user/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix ~/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
 
 Type=Application
 
 StartupNotify=true
 
-Path=~/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
+Path=/home/user/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
 
 Icon=93CE_Roon.0
 
@@ -135,13 +135,13 @@ The following instructions are for Ubuntu based distributions only (Debian could
 
 Name=Roon
 
-Exec=env WINEPREFIX="~/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix ~/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
+Exec=env WINEPREFIX="/home/user/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix ~/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
 
 Type=Application
 
 StartupNotify=true
 
-Path=~/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
+Path=/home/user/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
 
 Icon=93CE_Roon.0
 
