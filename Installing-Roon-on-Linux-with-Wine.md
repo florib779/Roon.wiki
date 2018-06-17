@@ -1,4 +1,4 @@
-# Installing Roon on Linux with wine
+# Installing Roon on Linux with Wine
 
 [Roon](https://roonlabs.com/)  has no native Linux remote client yet, but I hope they will bring us one in the future. Nevertheless, there is a possibility to install it with the help of [Wine](https://www.winehq.org/)  under Linux. For further information read the [active thread](https://community.roonlabs.com/t/ubuntu-17-10-64bit-roonserver-with-roon-on-wine/37520) at the Roon community forum.
 
