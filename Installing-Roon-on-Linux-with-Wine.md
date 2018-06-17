@@ -26,22 +26,22 @@ Roon remote was tested under the following distributions:
 * Thanks to Alan McLeod who gave me the inducement with [his post](https://community.roonlabs.com/t/roon-control-linux/23081/13) to give wine another try.
 * Thanks to evand who added the Arch Linux instructions (which I adjusted a bit to make the document more consistent).
 * Roon requires OpenGL 3.0 to run the remote ui. Maybe you have to install some graphic drivers.
-* Replace `user` everywhere with your username on your machine.
-* Uninstall all previous versions of Wine and any packages depend on it. Also delete or rename your wine folder if exists: `/home/user/.wine` (should not be really necessary, because you will create a new wine folder).
+* `~` is your user directory. All code lines (except those to start the program and the menu entry) in this document should work without any modifications. If not replace `~` with `/home/user`, while "user" stands for your username.
+* Uninstall all previous versions of Wine and any packages depend on it. Also delete or rename your wine folder if exists: `~/.wine` (should not be really necessary, because you will create a new wine folder).
 
 ## Instructions for Arch based distributions
 1. Ensure 32 bit libraries are enabled:
     1. https://wiki.archlinux.org/index.php/multilib
 1. Create the Wine instance:
-    1. `env WINEPREFIX=/home/user/WinRoon WINEARCH=win32 wine wineboot`
+    1. `env WINEPREFIX=~/WinRoon WINEARCH=win32 wine wineboot`
 1. Set the Windows version to Windows 7:
-    1. `env WINEPREFIX=/home/user/WinRoon winecfg`
+    1. `env WINEPREFIX=~/WinRoon winecfg`
 1. Install .Net 4.5:
-    1. `env WINEPREFIX=/home/user/WinRoon winetricks dotnet45`
+    1. `env WINEPREFIX=~/WinRoon winetricks dotnet45`
 1. Install Roon (previously downloaded)
-    1. `env WINEPREFIX=/home/user/WinRoon wine ~/Downloads/RoonInstaller.exe`
-1. To run it use the following (with the correct path to your username (x in the screenshot below)
-    1. `env WINEPREFIX=/home/user/WinRoon/ wine /home/user/WinRoon/drive_c/users/user/Local\ Settings/Application\ Data/Roon/Application/Roon.exe`
+    1. `env WINEPREFIX=~/WinRoon wine ~/Downloads/RoonInstaller.exe`
+1. To run it use the following (replace **user** with your user name)
+    1. `env WINEPREFIX=~/WinRoon/ wine ~/WinRoon/drive_c/users/user/Local\ Settings/Application\ Data/Roon/Application/Roon.exe`
 
 
 To launch it via Roon's desktop icon right click on it and paste in the above line in the Command entry dialogue (see screenshot below):
@@ -65,19 +65,19 @@ The following instructions are for Ubuntu based distributions only (Debian could
     1. `sudo wget http://winetricks.org/winetricks -O /usr/bin/winetricks`
         1. This command will overwrite your existing Winetricks. Most distributions provide an older version of Winetricks, which will not work. If you update Winetricks with your package manager in the future, this update will overwrite your manually added Winetricks.
 1. Create a new Wine directory (especially for Roon):
-    1. `env WINEPREFIX=/home/user/WinRoon WINEARCH=win64 wine wineboot`
+    1. `env WINEPREFIX=~/WinRoon WINEARCH=win64 wine wineboot`
 1. Open the configuration of Wine and choose “Windows 7”:
-    1. `env WINEPREFIX=/home/user/WinRoon winecfg`
+    1. `env WINEPREFIX=~/WinRoon winecfg`
 1. [Download](http://download.roonlabs.com/builds/RoonInstaller64.exe) Roon 64bit version.
 1. Choose your created Wine environment and install Roon from your Download-Folder:
-    1. `env WINEPREFIX=/home/user/WinRoon wine /home/user/Downloads/RoonInstaller64.exe`
+    1. `env WINEPREFIX=~/WinRoon wine ~/Downloads/RoonInstaller64.exe`
 1. Install .net from Microsoft (a dependency of Roon):
-    1. `env WINEPREFIX=/home/user/WinRoon winetricks dotnet45`
+    1. `env WINEPREFIX=~/WinRoon winetricks dotnet45`
     1. There will be asked some questions about registration keys - I always answered “yes”, but I think it doesn’t really matter.
 1. Set your Windows version again to “Windows 7” (changed through the installation process of dotnet):
-    1. `env WINEPREFIX=/home/user/WinRoon winecfg`
-1. Start your fresh installed Roon:
-    1. `env WINEPREFIX=/home/user/WinRoon wine /home/user/WinRoon/drive_c/users/user/Local\ Settings/Application\ Data/Roon/Application/Roon.exe`
+    1. `env WINEPREFIX=~/WinRoon winecfg`
+1. Start your fresh installed Roon (replace **user** with your user name):
+    1. `env WINEPREFIX=~/WinRoon wine ~/WinRoon/drive_c/users/user/Local\ Settings/Application\ Data/Roon/Application/Roon.exe`
 1. After installation you should create or edit the start menu entry. The shortcut created by the first installation of Roon will not work after future updates of Roon.
     1. `~/.local/share/applications/wine/Programs/Roon.desktop` (should be right for Ubuntu based distributions). 
 
@@ -86,13 +86,13 @@ The following instructions are for Ubuntu based distributions only (Debian could
 
 Name=Roon
 
-Exec=env WINEPREFIX="/home/user/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix /home/user/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
+Exec=env WINEPREFIX="~/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix ~/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
 
 Type=Application
 
 StartupNotify=true
 
-Path=/home/user/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
+Path=~/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
 
 Icon=93CE_Roon.0
 
@@ -114,18 +114,18 @@ The following instructions are for Ubuntu based distributions only (Debian could
 1. Install Wine and Winetricks:
     1. `sudo apt-get install --install-recommends winehq-stable`
 1. Create a new wine directory (especially for Roon):
-    1. `env WINEPREFIX=/home/user/WinRoon WINEARCH=win32 wine wineboot`
+    1. `env WINEPREFIX=~/WinRoon WINEARCH=win32 wine wineboot`
 1. Open the configuration of Wine and choose “Windows 7”:
-    1. `env WINEPREFIX=/home/user/WinRoon winecfg`
+    1. `env WINEPREFIX=~/WinRoon winecfg`
 1. [Download](http://download.roonlabs.com/builds/RoonInstaller.exe) Roon 32bit version.
 1. Choose your created Wine environment and install Roon from your Download-Folder:
-    1. `env WINEPREFIX=/home/user/WinRoon wine /home/user/Downloads/RoonInstaller.exe`
+    1. `env WINEPREFIX=~/WinRoon wine ~/Downloads/RoonInstaller.exe`
 1. Install .net from Microsoft (a dependency of Roon):
-    1. `env WINEPREFIX=/home/user/WinRoon winetricks dotnet45`
+    1. `env WINEPREFIX=~/WinRoon winetricks dotnet45`
       1. There will be asked some questions about registration keys - I always answered “yes”, but I think it doesn’t really matter.
       1. Installation process will take a while and there will be installed a lot of things. I had to restart the installation after manually downloading some dependencies to the wine temp-folder.
-1. Start your Roon installation:
-    1. `env WINEPREFIX=/home/user/WinRoon wine /home/user/WinRoon/drive_c/users/user/Local\ Settings/Application\ Data/Roon/Application/Roon.exe`
+1. Start your Roon installation (replace **user** with your user name):
+    1. `env WINEPREFIX=~/WinRoon wine ~/WinRoon/drive_c/users/user/Local\ Settings/Application\ Data/Roon/Application/Roon.exe`
 1. After installation you should create or edit the start menu entry. After installation you should create or edit the start menu entry. The shortcut created by the first installation of Roon will not work after future updates of Roon.
     1. `~/.local/share/applications/wine/Programs/Roon.desktop` (should be right for Ubuntu based distributions).
 
@@ -135,13 +135,13 @@ The following instructions are for Ubuntu based distributions only (Debian could
 
 Name=Roon
 
-Exec=env WINEPREFIX="/home/user/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix /home/user/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
+Exec=env WINEPREFIX="~/WinRoon" wine C:\\\\windows\\\\command\\\\start.exe /Unix ~/WinRoon/dosdevices/c:/users/user/Start\\ Menu/Programs/Roon.lnk
 
 Type=Application
 
 StartupNotify=true
 
-Path=/home/user/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
+Path=~/WinRoon/dosdevices/c:/users/user/Local Settings/Application Data/Roon/Application
 
 Icon=93CE_Roon.0
 
