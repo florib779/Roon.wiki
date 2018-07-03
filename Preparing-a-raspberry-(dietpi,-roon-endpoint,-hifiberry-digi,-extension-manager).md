@@ -25,12 +25,13 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
       1.  Software Optimized
           1.  Media Systems
               1.  Roon Bridge
+              1.  Roon Extension Manager
     1.  SSH-Server
         1.  Dropbear → OpenSSH
 1.  Enable Device in Roon Settings
 
-## Roon-Extensions
-1.  Dietpi-Config
+Roon-Extensions
+1.  Dietpi## -Config
     1.  Software Additonal
         1.  Shared Libraries
             1.  Node.js
@@ -39,54 +40,6 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
 1.  Log in as root and change the password for both root and the dietpi user
     1.  `passwd`
     1.  `passwd dietpi`
-
-## Extension Manager
-1.  `mkdir ~/.RoonExtensions`
-1.  `npm config set prefix '~/.RoonExtensions'`
-1.  `npm install -g https://github.com/TheAppgineer/roon-extension-manager.git`
-1.  `node ~/.RoonExtensions/lib/node_modules/roon-extension-manager/start.js`
-1.  [Autostart](https://github.com/LittleScarabee/RoonLabs/blob/master/services/roon-extension-manager.service)
-    1.  `cd ~/.RoonExtensions/lib`
-    1.  `curl -O https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/roon-extension-manager.sh`
-        1.  I think the updater script is not needed anymore, so I changed this file to this:
-
-
-```python
-#!/bin/sh
-
-cd node_modules/roon-extension-manager
-
-node . ignore service > /dev/null
-
-cd ../..
-```
-
-6.  `ssh root@raspi`
-1.  `nano /lib/systemd/system/roon-extension-manager.service`
-
-
-
-```python
-[Unit]
-Description=NodeJS app - Roon Extension Manager
-After=network.target
-
-[Service]
-User=dietpi
-WorkingDirectory=/home/dietpi/.RoonExtensions/lib                                    
-ExecStart=/home/dietpi/.RoonExtensions/lib/roon-extension-manager.sh
-Restart=always
-# Restart service after 10 seconds if node service crashes
-RestartSec=10
-
-[Install]
-WantedBy=multi-user.target
-```
-
-1.  `systemctl daemon-reload`
-1.  `systemctl enable roon-extension-manager.service`
-1.  `systemctl start roon-extension-manager.service`
-
 
 ### Local Repos
 
