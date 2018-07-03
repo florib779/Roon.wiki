@@ -42,11 +42,12 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
 ### Local Repos
 
 Since v0.7.0 of [roon-extension-manager](https://github.com/TheAppgineer/roon-extension-manager) it’s possible to create local repositories for extensions which are not in the official repository.
-1.  `mkdir ~/.RoonExtensions/lib/repos`
-1.  `cd ~/.RoonExtensions/lib/repos`
-1.  `touch package.json`
-1.  `touch repository.json`
-1.  `nano package.json`
+1. Login as root
+    1.  `mkdir ~/.RoonExtensions/lib/repos`
+    1.  `cd ~/.RoonExtensions/lib/repos`
+    1.  `touch package.json`
+    1.  `touch repository.json`
+    1.  `nano package.json`
 
 
 ```javascript
