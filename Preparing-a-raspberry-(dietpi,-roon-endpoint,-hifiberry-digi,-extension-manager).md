@@ -29,9 +29,7 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
     1.  SSH-Server
         1.  Dropbear → OpenSSH
 1.  Enable Device in Roon Settings
-
-Roon-Extensions
-1.  Dietpi## -Config
+1.  Dietpi-Config
     1.  Software Additonal
         1.  Shared Libraries
             1.  Node.js
