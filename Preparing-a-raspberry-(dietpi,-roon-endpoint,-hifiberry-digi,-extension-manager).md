@@ -62,7 +62,7 @@ Since v0.7.0 of [roon-extension-manager](https://github.com/TheAppgineer/roon-ex
 }
 ```
 
-1.  `nano repository.json`
+    1.  `nano repository.json`
 
 
 ```javascript
