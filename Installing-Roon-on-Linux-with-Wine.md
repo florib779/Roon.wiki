@@ -13,8 +13,10 @@ After the installation you should have a working Roon remote, server and endpoin
 
 ![Roon on Linux Screenshot](https://github.com/florib779/Roon/blob/master/screenshot.jpg)
 
+**Update:** spockfish has written a [script](https://github.com/RoPieee/roon-on-wine) that automates the installation process. This should be superfluous instructions below.
 
-Roon remote was tested under the following distributions:
+
+This instructions were tested under the following distributions:
 * [Arch Linux LXDE desktop / Manjaro KDE desktop (32 bit)](#instructions-for-arch-based-distributions)
 * Debian Buster XFCE 4.12 desktop
 * Fedora 27 Gnome desktop
