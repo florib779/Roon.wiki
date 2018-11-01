@@ -1,4 +1,4 @@
-Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard including roon extension manager with local extension repository.
+Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard including roon extension manager with local extension repository and Chromium webbrowser for roon-display.
 
 ## Dietpi 
 1. [Installation](https://dietpi.com/phpbb/viewtopic.php?f=8&t=9#p9)
@@ -33,6 +33,9 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
 ### Local Repos
 
 Since v0.7.0 of [roon-extension-manager](https://github.com/TheAppgineer/roon-extension-manager) it’s possible to create local repositories for extensions which are not in the official repository.
+
+Here is an example:
+
 1. Login as root
     1.  `mkdir ~/.RoonExtensions/lib/repos`
     1.  `cd ~/.RoonExtensions/lib/repos`
@@ -88,6 +91,23 @@ Since v0.7.0 of [roon-extension-manager](https://github.com/TheAppgineer/roon-ex
 # Do not switch to HDMI on boot
 hdmi_ignore_cec_init=1
 ```
+
+## Installing chromium
+1.  DietPi-Software
+      1.  Software Optimized
+          1.  Chromium
+
+A lot of packages will be installed.
+
+1.  Dietpi-Config
+      1. AutoStart Options
+          1. Browser Kiosk
+              1. Chromium - Dedicated use, without desktop
+                  1. Please enter a homepage URL to start with Chromium
+                      1. http://ip_of_your_raspberry:9100/display/
+
+In `/var/lib/dietpi/dietpi-software/installed/chromium-autostart.sh` you can add or edit serveral options for chromium.
+
 
 ## Links
 * [Installation of roon-extension-manager on DietPi](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation)
