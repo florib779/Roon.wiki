@@ -4,7 +4,7 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
 1. [Installation](https://dietpi.com/phpbb/viewtopic.php?f=8&t=9#p9)
 1.  DietPi-Config
     1.  Display Options
-        1.  Disable Overscan : Enabled
+        1.  Disable Overscan : On
     1.  Audio Options
         1.  Soundcard
             1.  hifiberry-digi
@@ -25,19 +25,10 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
       1.  Software Optimized
           1.  Media Systems
               1.  Roon Bridge
+                  1.  Enable Device in Roon-Settings
               1.  Roon Extension Manager
     1.  SSH-Server
         1.  Dropbear → OpenSSH
-1.  Enable Device in Roon Settings
-1.  Dietpi-Config
-    1.  Software Additonal
-        1.  Shared Libraries
-            1.  Node.js
-    1.  Development / Programming
-        1.  Git Client
-1.  Log in as root and change the password for both root and the dietpi user
-    1.  `passwd`
-    1.  `passwd dietpi`
 
 ### Local Repos
 
