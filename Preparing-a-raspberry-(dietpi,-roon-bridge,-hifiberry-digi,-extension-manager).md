@@ -90,8 +90,10 @@ hdmi_ignore_cec_init=1
 ```
 
 ## Links
-* [MEASUREMENTS: A look & listen to Roon Bridge](http://archimago.blogspot.de/2017/02/measurements-look-listen-to-roon-bridge.html)
+* [Installation of roon-extension-manager on DietPi](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation)
 * [Diet Pi Installation](https://github.com/pluggemi/roon-web-controller/wiki/Diet-Pi-Installation)
 * [Run node.js service with systemd](https://www.axllent.org/docs/view/nodejs-service-with-systemd/)
-* https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation
+* [MEASUREMENTS: A look & listen to Roon Bridge](http://archimago.blogspot.de/2017/02/measurements-look-listen-to-roon-bridge.html)
+
+
 
