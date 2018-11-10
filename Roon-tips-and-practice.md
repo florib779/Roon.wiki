@@ -1,0 +1,68 @@
+# Roon tips and practice
+
+Here you will find information and tips that can not be found in the [official Roon-documentation](https://kb.roonlabs.com/).
+
+This document is a collection of notes as a personal reminder or reference book for me, in the hope that it may be useful to others as well.
+
+## Audio material
+By default, Roon plays the highest-quality version of albums / tracks in your library, but to get Tidal albums / tracks in your library you need to favor them in Tidal or add them to Roon.
+
+### Sampling rate
+High sampling rates not only increase the maximum displayable frequency, but also make it easier to digitally edit the audio material: if the available sample rate is higher than what is needed, digital audio effects can use more samples for the calculation.
+
+For example, if you record 16-bit in the studio, you will not get full 16-bit, but a little less. In contrast, if you record in 24 bits, you will again not get a full 24 bits, but these can be converted to 16 bit for virtually complete loss of production.
+
+With the bit rates the quality jump from 16 to 24 bits is clear.
+
+### Digital Watermark
+Not infrequently in audiophile forums of a strange sound is reported, which can best be described as a kind of phaser effect or fluttering tremolo sound. This is mostly heard in streaming services, but also in purchased downloads and Internet radios.
+This is a digital watermark that is included as copy protection on Universal Music Group tracks. Universal Music recordings account for about 25% of most online catalogs, including Interscope, The Island Def Jam, Universal Republic, Verve, GRP, Impulse !, Decca, Deutsche Grammophon, Geffen, etc.
+
+UMG uses a spread spectrum watermark. The watermarking scheme modulates the total energy in two different bands, 1 kHz to 2.3 kHz and 2.3 to 3.6 kHz. The energy is focused on the most sensitive frequencies, as it is harder to attack or remove them without significant audible distortion. The energy is increased or decreased in blocks of 0.04 seconds. Listen closely to the original and watermark audio samples and try to focus on the 1kHz to 3.6kHz noise range.
+
+[https://www.mattmontag.com/music/universals-audible-watermark](https://www.mattmontag.com/music/universals-audible-watermark)
+
+## Sources for audio files
+Instead of buying downloads, it is often cheaper to buy used CDs. It makes sense to buy a download when an album is available, for example, in a higher quality. It is also advisable to compare different providers, as they often offer the same albums in different quality and prices. Unfortunately, there are also country-specific differences.
+
+A psychological effect of my personal experience is that you deal more intensively with a purchased album than, for example, with a streamed one.
+
+### Providers
+It should be mentioned here only providers who offer at least CD quality. Of course there are many other providers, but I personally use the following ones:
+
+[Find HD Music](http://www.findhdmusic.com/) is a search engine for high-resolution audio files.
+[Here](http://www.findhdmusic.com/high-definition/directory/) are listed all the services that are currently available for the search.
+As additional functions one can be informed about the appearance of new albums of his favorite artists by email.
+
+* 7digital
+  * Formats: FLAC, Hi-Res
+* Bandcamp
+  * Here, artists get 80-90% of sales.
+  * Formats: Hi-Res
+* Burning Shed
+  * Label of: Porcupine Tree, Anathema, Steven Wilson ...
+  * Formats: FLAC, Hi-Res
+* Hiresaudio
+  * Formats: FLAC, Hi-Res
+* Nuclear Blast
+  * Seems to have discontinued the download business.
+* Qobuz
+  * Tip: If a booklet exists for an album, all you have to do is purchase a song to download the booklet (does not work on 7digital).
+  * Formats: FLAC, Hi-Res
+* Tidal-Store
+  * Mostly higher prices than other providers.
+  * In general, all albums / tracks that are available for streaming are also available as downloads.
+
+## Physical Media
+
+### CDs/DVDs
+
+#### Ripping
+* [morituri](https://github.com/thomasvs/morituri)
+  * `rip offset find`
+  * `rip cd rip --offset=6 --output-directory="/home/user/flac/" --track-template="%t %n" --disc-template="%A - %d" --working-directory="/tmp/"`
+* [DVD Audio Extractor](http://www.dvdae.com/) (commercial)
+* [How to Rip a DTS "5.1 Music Disc" to FLAC and keep the surround sound](https://ubuntuforums.org/showthread.php?t=1849260)
+
+
+To be continued ...
