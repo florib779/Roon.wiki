@@ -1,20 +1,18 @@
-# Roon tips and practice
-
 Here you will find information and tips that can not be found in the [official Roon-documentation](https://kb.roonlabs.com/).
 
 This document is a collection of notes as a personal reminder or reference book for me, in the hope that it may be useful to others as well.
 
-## Audio material
+# Audio material
 By default, Roon plays the highest-quality version of albums / tracks in your library, but to get Tidal albums / tracks in your library you need to favor them in Tidal or add them to Roon.
 
-### Sampling rate
+## Sampling rate
 High sampling rates not only increase the maximum displayable frequency, but also make it easier to digitally edit the audio material: if the available sample rate is higher than what is needed, digital audio effects can use more samples for the calculation.
 
 For example, if you record 16-bit in the studio, you will not get full 16-bit, but a little less. In contrast, if you record in 24 bits, you will again not get a full 24 bits, but these can be converted to 16 bit for virtually complete loss of production.
 
 With the bit rates the quality jump from 16 to 24 bits is clear.
 
-### Digital Watermark
+## Digital Watermark
 Not infrequently in audiophile forums of a strange sound is reported, which can best be described as a kind of phaser effect or fluttering tremolo sound. This is mostly heard in streaming services, but also in purchased downloads and Internet radios.
 This is a digital watermark that is included as copy protection on Universal Music Group tracks. Universal Music recordings account for about 25% of most online catalogs, including Interscope, The Island Def Jam, Universal Republic, Verve, GRP, Impulse !, Decca, Deutsche Grammophon, Geffen, etc.
 
@@ -22,12 +20,12 @@ UMG uses a spread spectrum watermark. The watermarking scheme modulates the tota
 
 [https://www.mattmontag.com/music/universals-audible-watermark](https://www.mattmontag.com/music/universals-audible-watermark)
 
-## Sources for audio files
+# Sources for audio files
 Instead of buying downloads, it is often cheaper to buy used CDs. It makes sense to buy a download when an album is available, for example, in a higher quality. It is also advisable to compare different providers, as they often offer the same albums in different quality and prices. Unfortunately, there are also country-specific differences.
 
 A psychological effect of my personal experience is that you deal more intensively with a purchased album than, for example, with a streamed one.
 
-### Providers
+## Providers
 It should be mentioned here only providers who offer at least CD quality. Of course there are many other providers, but I personally use the following ones:
 
 [Find HD Music](http://www.findhdmusic.com/) is a search engine for high-resolution audio files.
@@ -38,7 +36,7 @@ As additional functions one can be informed about the appearance of new albums o
   * Formats: FLAC, Hi-Res
 * Bandcamp
   * Here, artists get 80-90% of sales.
-  * Formats: Hi-Res
+  * Formats: FLAC, [Hi-Res](https://bandcamp.com/tag/hi-res)
 * Burning Shed
   * Label of: Porcupine Tree, Anathema, Steven Wilson ...
   * Formats: FLAC, Hi-Res
@@ -46,23 +44,49 @@ As additional functions one can be informed about the appearance of new albums o
   * Formats: FLAC, Hi-Res
 * Nuclear Blast
   * Seems to have discontinued the download business.
+  * FLAC, Hi-Res
 * Qobuz
   * Tip: If a booklet exists for an album, all you have to do is purchase a song to download the booklet (does not work on 7digital).
-  * Formats: FLAC, Hi-Res
+  * [Formats](https://help.qobuz.com/hc/en-us/articles/115001676072-What-are-the-different-sound-qualities-and-audio-formats-): FLAC, Hi-Res
 * Tidal-Store
   * Mostly higher prices than other providers.
   * In general, all albums / tracks that are available for streaming are also available as downloads.
 
-## Physical Media
+# Physical Media
 
-### CDs/DVDs
+## CDs/DVDs
 
-#### Ripping
+### Ripping
+
+* [Exact Autio Copy](http://www.exactaudiocopy.de/)
 * [morituri](https://github.com/thomasvs/morituri)
   * `rip offset find`
   * `rip cd rip --offset=6 --output-directory="/home/user/flac/" --track-template="%t %n" --disc-template="%A - %d" --working-directory="/tmp/"`
 * [DVD Audio Extractor](http://www.dvdae.com/) (commercial)
 * [How to Rip a DTS "5.1 Music Disc" to FLAC and keep the surround sound](https://ubuntuforums.org/showthread.php?t=1849260)
+
+# Local files
+## Tagging (meta data)
+Roon cleans up your music library and updates the metadata associated with your music.
+
+Although Roon has a rich metadata database, it sometimes happens, especially for less popular albums, that they can not be identified. Here it is helpful to tag these to supplement the missing data.
+
+Software for editing meta data:
+* [Musicbrainz Picard](https://picard.musicbrainz.org/)
+* [Beets](http://beets.io/)
+
+[File Tag Best Practice](http://kb.roonlabs.com/File_Tag_Best_Practice)
+
+Starting in Roon 1.5 (Build 354), any track with the file tag `ROONRADIOBAN` set to values 1 or true or yes will no longer be selected by Radio.
+
+## Converting
+
+### 5.1 flac to Stereo flac
+`ffmpeg -i /audio/5.1-input.flac -ac 2 /audio/stereo.flac`
+
+### DTS wav to other lossless formats
+If necessary simply replace .wav with another file format:
+`for file in *.wav; do name=$(echo $file | sed "s/\\.wav//g"); ffmpeg -acodec dts -i "$name".wav -vn -sn -acodec flac "$name".flac; done`
 
 
 To be continued ...
