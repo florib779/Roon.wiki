@@ -36,7 +36,7 @@ As additional functions one can be informed about the appearance of new albums o
   * Formats: FLAC, Hi-Res
 * Bandcamp
   * Here, artists get 80-90% of sales.
-  * Formats: FLAC, [Hi-Res](https://bandcamp.com/tag/hi-res)
+  * Formats: FLAC, [Hi-Res](https://bandcamp.com/tag/hi-res) (not all files are tagged as Hi-Res by far)
 * Burning Shed
   * Label of: Porcupine Tree, Anathema, Steven Wilson ...
   * Formats: FLAC, Hi-Res
@@ -131,5 +131,36 @@ Setpoints of the images to take advantage of the full width of the display:
 ## Scanning
 [Naps2](https://www.naps2.com/)
 
+# Roon-Components
+By separating core and control and output components, you get the greatest possible freedom and flexibility. The strict separation of the three following components has the advantage that the graphics-intensive control app runs with the user interface on another device and the central Roon computer is relieved of the complex graphics operations. This constellation brings clearly audible advantages over a full installation of Roon.
+
+## Roon Core/R.O.C.K.
+[What are the differences (Roon Endpoint OS Options, Roon Server vs R.O.C.K.)?](https://community.roonlabs.com/t/what-are-the-differences-roon-endpoint-os-options-roon-server-vs-rock/26448/7)
+
+### Remote control
+* shutdown via URL: `http://rock.local/1/poweroff`
+
+### Fritz!Box
+* R.O.C.K. can be started by the Fritz!Box (WOL)
+* Network → Network Connections → Gerät bearbeiten (Pen) → Wake on LAN (at the bottom) → Start Computer
+* If a hard drive is used as NAS storage, it can be put on some routers (for example Fritz! Box) in the energy saving mode.
+  * [ROCK does not spin down drives as a choice. Spinning up and down drives decreases their longevity quite a bit, and in some circumstances can use more power.](https://community.roonlabs.com/t/roon-core-idle-activity/30465/11)
+* NAS-URLs for file managers
+  * `\\fritz.nas\FRITZ.NAS`
+  * `smb://fritz.nas/FRITZ.NAS/`
+* Access via FTP from the computer.
+* Fritz!Box does not index automatically.
+* It may happen that FRITZ.NAS does not recognize albums, despite many attempts to scan / copy the albums again, etc.
+  * To counter such limitations, it is best to connect the external storage directly to the core.
+
+### External Storage
+[ROCK: Storage Basics](http://kb.roonlabs.com/ROCK:_Storage_Basics)
+
+* In the case of a drive failure easy to replace.
+* Easy to update at a later date.
+* External storage can be easily removed, for example, before updating (to make sure that the music files are not deleted). This should not be the case, but who know's?
+* External storage has a more favorable effect on the heat development within the housing than an internal hard drive.
+* R.O.C.K. also works with NTFS, FAT32 and ext2 / 3/4 drives, but if you're new to USB storage, our recommendation would be exFAT.
+  * With FAT no "Watching for new files in real time" works -> ext4 works.
 
 To be continued ...
