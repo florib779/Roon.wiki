@@ -88,5 +88,48 @@ Starting in Roon 1.5 (Build 354), any track with the file tag `ROONRADIOBAN` set
 If necessary simply replace .wav with another file format:
 `for file in *.wav; do name=$(echo $file | sed "s/\\.wav//g"); ffmpeg -acodec dts -i "$name".wav -vn -sn -acodec flac "$name".flac; done`
 
+## Grouping tracks in Roon
+This procedure is currently a bit awkward. First, all pieces that are to be grouped must be tagged with an external (not within Roon) tag editor according to the following scheme:
+
+* `WORK`: The Dark Ages/Babylon
+* `PART`: I. The Dark Ages
+* `WORK`: The Dark Ages/Babylon
+* `PART`: II. Babylon
+
+Afterwards the album has to be edited in Roon:
+
+Metadata Preferences → Multi-part Composition Group → Choose Prefer File
+
+## Editing, Cutting of audio files
+Free software for editing audio files (for most plattforms):
+* [Audacity](https://www.audacityteam.org/)
+* [Ocenaudio](https://www.ocenaudio.com/)
+
+# Images
+In Roon, all the images embedded in the file tags, are stored next to the audio files or stored in a folder called "artwork, scans" next to the files are displayed. This includes all images that include cover, front or folder.
+
+## Artists, Composers
+Setpoints of the images to take advantage of the full width of the display:
+* resolution examples
+  * 1900 x 1000 or larger in the same aspect ratio
+  * 1728 x 1080
+  * 1600 x 1000
+  * 1280 x 720
+* at least 960px and aspect ratio greater than 1.55
+
+## Sources for images
+* Cover
+  * [Discogs](https://www.discogs.com/)
+  * [Fanart.tv](https://fanart.tv/)
+    * Front-Cover, CD
+    * There is a [Plugin for Musicbrainz Picard](https://picard.musicbrainz.org/plugins/) available. To use this an API key must be entered.
+  * [Coveralia](http://www.coveralia.com/)
+* Bandfotos
+  * [Fanart.tv](https://fanart.tv/)
+  * [Wikipedia](https://www.wikipedia.org/)
+
+## Scanning
+[Naps2](https://www.naps2.com/)
+
 
 To be continued ...
