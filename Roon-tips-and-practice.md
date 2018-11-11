@@ -195,20 +195,18 @@ In general, it does not hurt if the device (core and bridge) is turned on around
 ##### Skills
 * Musikfakten
 * Sonos
-  * voice commands that are working with Sonos-Hardware and Roon
+  * When a voice command is input, playback is interrupted on all Sonos zones.
+  * voice commands that are working with Sonos-Hardware and Roon (German):
     * Lautstärke auf 3 (30 %) in (Raumname) 
-    * 0-10 Lautstärkestufen 
+      * 0-10 Lautstärkestufen 
     * Leiser/lauter in (Raumname)
+    * (Mach Lautstärke-Stufe Stufen leiser)
+    * (Mach Lautstärke-Stufe Stufen lauter)
     * Ton aus in (Raumname) 
-    * Ton ein in (Raumname) 
-    * Mach Lautstärke-Stufe Stufen leiser
-    * Mach Lautstärke-Stufe Stufen lauter
-    * Softer
-    * Spiele Musik in (Raumname)
+    * Ton ein in (Raumname)
     * Pause in (Raumname)
     * Fortsetzen in (Raumname)
       * After resuming playback stops after a short time* Nächster Song
-    * Überspringen
     * Stoppe die Musikwiedergabe in 3 Minuten
 
 
