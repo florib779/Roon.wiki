@@ -18,7 +18,7 @@ This is a digital watermark that is included as copy protection on Universal Mus
 
 UMG uses a spread spectrum watermark. The watermarking scheme modulates the total energy in two different bands, 1 kHz to 2.3 kHz and 2.3 to 3.6 kHz. The energy is focused on the most sensitive frequencies, as it is harder to attack or remove them without significant audible distortion. The energy is increased or decreased in blocks of 0.04 seconds. Listen closely to the original and watermark audio samples and try to focus on the 1kHz to 3.6kHz noise range.
 
-[https://www.mattmontag.com/music/universals-audible-watermark](https://www.mattmontag.com/music/universals-audible-watermark)
+[Universals audible watermark](https://www.mattmontag.com/music/universals-audible-watermark)
 
 # Sources for audio files
 Instead of buying downloads, it is often cheaper to buy used CDs. It makes sense to buy a download when an album is available, for example, in a higher quality. It is also advisable to compare different providers, as they often offer the same albums in different quality and prices. Unfortunately, there are also country-specific differences.
@@ -134,6 +134,8 @@ Setpoints of the images to take advantage of the full width of the display:
 # Roon-Components
 By separating core and control and output components, you get the greatest possible freedom and flexibility. The strict separation of the three following components has the advantage that the graphics-intensive control app runs with the user interface on another device and the central Roon computer is relieved of the complex graphics operations. This constellation brings clearly audible advantages over a full installation of Roon.
 
+In general, it does not hurt if the device (core and bridge) is turned on around the clock. Of course, this assumes that you use an energy-efficient device as core and/or output. Since Roon Bridge requires very little CPU, there is little CPU activity (heat) and power consumption. On RaspberryPis it's also possible to limit the maximum processor performance. Shutting down a device, allowing all components to cool down (contraction), then rebooting and re-heating the components will probably do more harm than running it at a constant temperature.
+
 ## Roon Core/R.O.C.K.
 [What are the differences (Roon Endpoint OS Options, Roon Server vs R.O.C.K.)?](https://community.roonlabs.com/t/what-are-the-differences-roon-endpoint-os-options-roon-server-vs-rock/26448/7)
 
@@ -142,7 +144,7 @@ By separating core and control and output components, you get the greatest possi
 
 ### Fritz!Box
 * R.O.C.K. can be started by the Fritz!Box (WOL)
-* Network → Network Connections → Gerät bearbeiten (Pen) → Wake on LAN (at the bottom) → Start Computer
+  * Network → Network Connections → Gerät bearbeiten (Pen) → Wake on LAN (at the bottom) → Start Computer
 * If a hard drive is used as NAS storage, it can be put on some routers (for example Fritz! Box) in the energy saving mode.
   * [ROCK does not spin down drives as a choice. Spinning up and down drives decreases their longevity quite a bit, and in some circumstances can use more power.](https://community.roonlabs.com/t/roon-core-idle-activity/30465/11)
 * NAS-URLs for file managers
@@ -160,7 +162,55 @@ By separating core and control and output components, you get the greatest possi
 * Easy to update at a later date.
 * External storage can be easily removed, for example, before updating (to make sure that the music files are not deleted). This should not be the case, but who know's?
 * External storage has a more favorable effect on the heat development within the housing than an internal hard drive.
-* R.O.C.K. also works with NTFS, FAT32 and ext2 / 3/4 drives, but if you're new to USB storage, our recommendation would be exFAT.
-  * With FAT no "Watching for new files in real time" works -> ext4 works.
+* R.O.C.K. also works with NTFS, FAT32 and ext2/3/4 drives, but if you're new to USB storage, Roon's recommendation is exFAT.
+  * With FAT32 no "Watching for new files in real time" works -> ext4 works.
+
+## Possible Roon-Outputs
+* Always use Ethernet between core and output.
+  * Roon offers comprehensive and robust support for WiFi, but the sound quality is often not the same. For your highest quality rooms, plan for wired Gigabit Ethernet connections between the core and the outputs.
+* [Electrically Isolate Your Networked Audio](http://www.audiostream.com/content/electrically-isolate-your-networked-audio)
+  * Therefore, do not state as a categorical fact that Ethernet cables do not make a difference: you can, but not to the degree that you envisioned, and longer cables could accommodate more RF. This does not mean that you have to spend a fortune to solve the problem - far from it - but well-made and double-shielded (shielded twisted-pair plus shielded sheath) Ethernet cables are worth considering.
+
+### RaspberryPi
+* [Raspberry Pi 384 kHz/32 bit playback](https://community.roonlabs.com/t/raspberry-pi-384-khz-32-bit-playback/16529)
+  * Hifiberry: Dedicated S/PDIF interface chip supports up to 192kHz/24bit resolution. While the hardware can output DTS/Dolby Digital, the software must be customized to support this.
+    * 192kHz playback in S/PDIF is not officially supported over TOSLink (due to bandwidth limitations of TOSLink). Although this could work in some cases.
+    * maximum 96kHz/24bit with Sennheiser RS 185 (TOSLink), otherwise no sound output.
+  * [Raspberry Pi Tube HAT - Pi 2 Design](https://community.roonlabs.com/t/raspberry-pi-tube-hat-pi-2-design/10499)
+
+#### Distributions for Roon Bridge
+* [DietPi: creating a lean-and-mean Roon Bridge](https://community.roonlabs.com/t/dietpi-creating-a-lean-and-mean-roon-bridge/13908)
+* [Ropieee](http://www.ropieee.org/)
+
+### Amazon Echo (Dot)
+* Playback of Roon via Bluetooth possible.
+* Echo 3-Band Equalizer.
+  * Can be controlled by voice command too.
+
+#### Music-related voice commands (German)
+##### Informationen
+* Wer ist der Sänger von [Band]?
+* Was war das [Zahl] Album von [Künstler/ Künstler]?
+
+##### Skills
+* Musikfakten
+* Sonos
+  * voice commands that are working with Sonos-Hardware and Roon
+    * Lautstärke auf 3 (30 %) in (Raumname) 
+    * 0-10 Lautstärkestufen 
+    * Leiser/lauter in (Raumname)
+    * Ton aus in (Raumname) 
+    * Ton ein in (Raumname) 
+    * Mach Lautstärke-Stufe Stufen leiser
+    * Mach Lautstärke-Stufe Stufen lauter
+    * Softer
+    * Spiele Musik in (Raumname)
+    * Pause in (Raumname)
+    * Fortsetzen in (Raumname)
+      * After resuming playback stops after a short time* Nächster Song
+    * Überspringen
+    * Stoppe die Musikwiedergabe in 3 Minuten
+
+
 
 To be continued ...
