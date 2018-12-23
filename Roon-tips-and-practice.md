@@ -131,6 +131,17 @@ Setpoints of the images to take advantage of the full width of the display:
 ## Scanning
 [Naps2](https://www.naps2.com/)
 
+## Web Display
+Since Roon Build 354 it's possible to [display](http://kb.roonlabs.com/Displays) Now Playing information and lyrics in your webbrowser and Chromecast devices.
+
+### FireTV devices
+It's possible to display it on FireTV devices with Firefox and Silk (others not tested yet).
+
+You will get the problem that the screen turns off after a certain time. To avoid this I have installed the app Screen On per sideload. This app is certainly not the most elegant solution, but works so far for me. After a reboot I have to start the app again.
+
+### Tablet
+To show it on my Android tablet I'm using the app [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/).
+
 # Roon-Components
 By separating core and control and output components, you get the greatest possible freedom and flexibility. The strict separation of the three following components has the advantage that the graphics-intensive control app runs with the user interface on another device and the central Roon computer is relieved of the complex graphics operations. This constellation brings clearly audible advantages over a full installation of Roon.
 
