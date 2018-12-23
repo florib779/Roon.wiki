@@ -25,6 +25,9 @@ Instead of buying downloads, it is often cheaper to buy used CDs. It makes sense
 
 A psychological effect of my personal experience is that you deal more intensively with a purchased album than, for example, with a streamed one.
 
+A good source to find Hi Res Audio is [Meridianunplugged](http://www.meridianunplugged.com/ubbthreads/ubbthreads.php?ubb=showflat&Number=268318).
+This is primarily about MQA files, but these are often found in FLAC or WAV format at different providers.
+
 ## Providers
 It should be mentioned here only providers who offer at least CD quality. Of course there are many other providers, but I personally use the following ones:
 
