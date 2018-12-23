@@ -61,7 +61,7 @@ As additional functions one can be informed about the appearance of new albums o
 
 ### Ripping
 
-* [Exact Autio Copy](http://www.exactaudiocopy.de/)
+* [Exact Audio Copy](http://www.exactaudiocopy.de/)
 * [morituri](https://github.com/thomasvs/morituri)
   * `rip offset find`
   * `rip cd rip --offset=6 --output-directory="/home/user/flac/" --track-template="%t %n" --disc-template="%A - %d" --working-directory="/tmp/"`
@@ -109,7 +109,15 @@ Free software for editing audio files (for most plattforms):
 * [Ocenaudio](https://www.ocenaudio.com/)
 
 # Images
-In Roon, all the images embedded in the file tags, are stored next to the audio files or stored in a folder called "artwork, scans" next to the files are displayed. This includes all images that include cover, front or folder.
+In Roon, all the images embedded in the file tags, are stored next to the audio files or stored in a folder called `artwork` or `scans` next to the files are displayed. This includes all images that include `cover`, `front` or `folder`.
+
+Related to [this post](https://community.roonlabs.com/t/has-liner-notes/55822/2) images will be showed in the following order on the album page:
+
+1. `scans` or `artwork`
+   1. `cover.jpg` or `front.jpg` or `folder.jpg`
+      1. `back.jpg`
+         1. `booklet1.jpg` or `liner1.jpg`
+         2. `booklet2.jpg` or `liner2.jpg`
 
 ## Artists, Composers
 Setpoints of the images to take advantage of the full width of the display:
