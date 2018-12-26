@@ -153,6 +153,12 @@ You will get the problem that the screen turns off after a certain time. To avoi
 ### Tablet
 To show it on my Android tablet I'm using the app [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/).
 
+## Clear TIDAL Image Cache
+1. Quit Roon (or RoonServer)
+2. Find and open your [Roon or RoonServer folder](https://kb.roonlabs.com/Database_Location)
+3. Locate and delete only the cache folder (Roon/Cache)
+4. Restart Roon
+
 # Roon-Components
 By separating core and control and output components, you get the greatest possible freedom and flexibility. The strict separation of the three following components has the advantage that the graphics-intensive control app runs with the user interface on another device and the central Roon computer is relieved of the complex graphics operations. This constellation brings clearly audible advantages over a full installation of Roon.
 
