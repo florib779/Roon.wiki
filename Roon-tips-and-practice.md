@@ -108,6 +108,10 @@ Free software for editing audio files (for most plattforms):
 * [Audacity](https://www.audacityteam.org/)
 * [Ocenaudio](https://www.ocenaudio.com/)
 
+# Streaming
+## TIDAL
+If you have problems with TIDAL, disable your account and activate it again.
+
 # Images
 In Roon, all the images embedded in the file tags, are stored next to the audio files or stored in a folder called `artwork` or `scans` next to the files are displayed. This includes all images that include `cover`, `front` or `folder`.
 
