@@ -134,17 +134,14 @@ Setpoints of the images to take advantage of the full width of the display:
 
 ## Sources for images
 * Cover
+  * [Coveralia](http://www.coveralia.com/)
   * [Discogs](https://www.discogs.com/)
   * [Fanart.tv](https://fanart.tv/)
     * Front-Cover, CD
     * There is a [Plugin for Musicbrainz Picard](https://picard.musicbrainz.org/plugins/) available. To use this an API key must be entered.
-  * [Coveralia](http://www.coveralia.com/)
 * Bandfotos
   * [Fanart.tv](https://fanart.tv/)
   * [Wikipedia](https://www.wikipedia.org/)
-
-## Scanning
-[Naps2](https://www.naps2.com/)
 
 ## Web Display
 Since Roon Build 354 it's possible to [display](http://kb.roonlabs.com/Displays) Now Playing information and lyrics in your webbrowser and Chromecast devices.
