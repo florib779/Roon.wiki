@@ -150,12 +150,9 @@ Setpoints of the images to take advantage of the full width of the display:
 Since Roon Build 354 it's possible to [display](http://kb.roonlabs.com/Displays) Now Playing information and lyrics in your webbrowser and Chromecast devices.
 
 ### FireTV devices
-It's possible to display it on FireTV devices with Firefox and Silk (others not tested yet).
+It's possible to display it on FireTV devices with Firefox and Silk.
 
-You will get the problem that the screen turns off after a certain time. To avoid this I have installed the app Screen On per sideload. This app is certainly not the most elegant solution, but works so far for me. After a reboot I have to start the app again.
-
-### Tablet
-To show it on my Android tablet I'm using the app [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/).
+To prevent the screen from shutting off after a while, I use the app [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/) on my Android tablet and FireTV (there are different apks available).
 
 ## Clear TIDAL Image Cache
 1. Quit Roon (or RoonServer)
