@@ -5,6 +5,7 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
 1.  DietPi-Config
     1.  Display Options
         1.  Disable Overscan : On
+        2.  Overscan Compensation [L:-25] [R:-25] [T:-40] [B:-40]
     1.  Audio Options
         1.  Soundcard
             1.  hifiberry-digi
