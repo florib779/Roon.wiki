@@ -1,16 +1,19 @@
-Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard including roon extension manager with local extension repository and Chromium webbrowser for roon-display.
+Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard including roon extension manager with local extension repository (and Chromium webbrowser for [Roon's web display](https://kb.roonlabs.com/Displays#Web_Display)).
+
+Note: The raspberry 3 CPU seems not be powerful enough to display the realtime lyrics exactly. Despite changing many parameters such as CPU performance, no satisfactory result has yet been achieved. So for the time being I have set the values back to the most economical variant.
 
 ## Dietpi 
 1. [Installation](https://dietpi.com/phpbb/viewtopic.php?f=8&t=9#p9)
 1.  DietPi-Config
     1.  Display Options
+        1.  GPU/RAM Memory Split
+            1. Server  : 16 MB GPU | 1008 MB RAM
         1.  Overscan : [On]
-        2.  Overscan Compensation [L:-25] [R:-25] [T:-40] [B:-40]
-        3.  HDMI Boost : [On] 
+        1.  Overscan Compensation [L:-25] [R:-25] [T:-40] [B:-40]
     1.  Audio Options
         1.  Soundcard
             1.  hifiberry-digi
-        1.  PSU noise reduction ?
+        1.  [PSU noise reduction](https://dietpi.com/phpbb/viewtopic.php?t=1337) : [Enabled]
     1.  Perfomance Options
         1.  Change CPU Governor : powersave
     1.  Language/Regional Options
