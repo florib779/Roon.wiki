@@ -12,7 +12,7 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
             1.  hifiberry-digi
         1.  PSU noise reduction ?
     1.  Perfomance Options
-        1.  CPU Governor : [ondemand]
+        1.  Change CPU Governor : powersave
     1.  Language/Regional Options
         1.  Locale
             1.  de_DE.UTF-8
