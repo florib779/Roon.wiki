@@ -109,6 +109,42 @@ A lot of packages will be installed.
 
 In `/var/lib/dietpi/dietpi-software/installed/chromium-autostart.sh` you can add or edit serveral options for chromium.
 
+```bash
+#!/bin/bash
+#Autostart run script for Kiosk mode, based on @AYapejian https://github.com/Fourdee/DietPi/issues/1737#issue-318697621
+# - Please see /root/.chromium-browser.init (and /etc/chromium.d/custom_flags) for additional egl/gl init options
+
+# Command line switches https://peter.sh/experiments/chromium-command-line-switches/
+#       --test-type gets rid of some of the chromium warnings that you may or may not care about in kiosk on a LAN
+#   --pull-to-refresh=1
+#   --ash-host-window-bounds="400,300"
+
+# - Resolution to use for kiosk mode, should ideally match current system resolution
+RES_X=$(grep -m1 '^[[:blank:]]*SOFTWARE_CHROMIUM_RES_X=' /DietPi/dietpi.txt | sed 's/^[^=]*=//')
+RES_Y=$(grep -m1 '^[[:blank:]]*SOFTWARE_CHROMIUM_RES_Y=' /DietPi/dietpi.txt | sed 's/^[^=]*=//')
+
+CHROMIUM_OPTS="--kiosk --test-type --window-size=$RES_X,$RES_Y --start-fullscreen --start-maximized --window-position=0,0"
+# - If you want tablet mode, uncomment the next line.
+#CHROMIUM_OPTS+=' --force-tablet-mode --tablet-ui'
+
+# - Add URL for first run:
+URL=$(grep -m1 '^[[:blank:]]*SOFTWARE_CHROMIUM_AUTOSTART_URL=' /DietPi/dietpi.txt | sed 's/^[^=]*=//')
+#CHROMIUM_OPTS+=" --homepage $URL"
+
+# Prevent showing "restore pages"
+CHROMIUM_OPTS+=" --homepage --app=$URL"
+
+#Find absolute filepath location of Chromium binary.
+FP_CHROMIUM=$(which chromium)
+if [[ ! $FP_CHROMIUM ]]; then
+
+        # - Assume RPi
+        FP_CHROMIUM="$(which chromium-browser)"
+
+fi
+
+xinit $FP_CHROMIUM $CHROMIUM_OPTS
+```
 
 ## Links
 * [Installation of roon-extension-manager on DietPi](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation)
