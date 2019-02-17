@@ -87,6 +87,12 @@ Here is an example:
     "repository": { "url": "" }
 }]
 ```
+## Installing CEC-Controller
+As you can see above, I have already added the [roon-cec-controller-extension](https://github.com/benjaminbellamy/roon-cec-controller-extension) to the repo of the roon-extension-manager. With this extension, I am able to control roon via the remote control of my TV, but only when the TV is on.
+
+1. `sudo apt-get install cec-utils`
+
+I just had to install the extension via roon-extension-manager and it worked.
 
 ## Further adjustments
 `nano /DietPi/config.txt`
