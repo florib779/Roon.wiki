@@ -65,8 +65,7 @@ Here is an example:
 
 
 ```javascript
-[{
-    "display_name": "Web / Connectivity",
+_name": "Web / Connectivity",
     "extensions": [{
         "author": "marcelveldt",
         "display_name": "roon-extension-api-proxy",
@@ -76,17 +75,18 @@ Here is an example:
             "url": "https://github.com/marcelveldt/roon-extension-api-proxy.git"
         }
     },
-    {
-        "author": "Kevin Ketterle",
-        "display_name": "Roon Now",
-        "description": "Extension for the Roon music player which simply provides a \"Now Playing\" screen",
+    { 
+        "author": "Benjamin Bellamy",
+        "display_name": "roon-cec-controller-extension",
+        "description": "Roon CEC Controller Extension",
         "repository": {
             "type": "git",
-            "url": "https://github.com/fxtwenty/roon-now.git"
+            "url": "https://github.com/benjaminbellamy/roon-cec-controller-extension.git"
         }
     }],
     "repository": { "url": "" }
 }]
+
 ```
 
 ## Further adjustments
