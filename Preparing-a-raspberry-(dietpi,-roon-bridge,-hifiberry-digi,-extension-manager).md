@@ -68,7 +68,7 @@ Here is an example:
     "display_name": "Web / Connectivity",
     "extensions": [{
         "author": "marcelveldt",
-        "display_name": "roon-extension-api-proxy",
+        "display_name": "Api Proxy",
         "description": "Restfull api proxy to Roon JS API",
         "repository": {
             "type": "git",
@@ -76,12 +76,12 @@ Here is an example:
         }
     },
     {
-        "author": "Kevin Ketterle",
-        "display_name": "Roon Now",
-        "description": "Extension for the Roon music player which simply provides a \"Now Playing\" screen",
+        "author": "Benjamin Bellamy",
+        "display_name": "CEC Controller",
+        "description": "Roon CEC Controller Extension",
         "repository": {
             "type": "git",
-            "url": "https://github.com/fxtwenty/roon-now.git"
+            "url": "https://github.com/benjaminbellamy/roon-cec-controller-extension.git"
         }
     }],
     "repository": { "url": "" }
