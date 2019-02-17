@@ -60,7 +60,6 @@ Here is an example:
     }
 }
 ```
-
     1.  `nano repository.json`
 
 
