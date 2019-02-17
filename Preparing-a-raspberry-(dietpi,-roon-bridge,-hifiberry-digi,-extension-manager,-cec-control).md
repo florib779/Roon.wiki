@@ -74,8 +74,12 @@ Here is an example:
             "type": "git",
             "url": "https://github.com/marcelveldt/roon-extension-api-proxy.git"
         }
-    },
-    {
+    }],
+    "repository": { "url": "" }
+},
+{
+    "display_name": "Device Control",
+    "extensions": [{
         "author": "Benjamin Bellamy",
         "display_name": "CEC Controller",
         "description": "Roon CEC Controller Extension",
@@ -88,9 +92,9 @@ Here is an example:
 }]
 ```
 ## Installing CEC-Controller
-As you can see above, I have already added the [roon-cec-controller-extension](https://github.com/benjaminbellamy/roon-cec-controller-extension) to the repo of the roon-extension-manager. With this extension, I am able to control roon via the remote control of my TV, but only when the TV is on.
+As you can see above, I have already added the [roon-cec-controller-extension](https://github.com/benjaminbellamy/roon-cec-controller-extension) to the repo of the roon-extension-manager. With this extension, I am able to control roon via the remote control of my TV, but only when the TV is on. If the extension is enabled I can no longer control my TV.
 
-1. `sudo apt-get install cec-utils`
+`sudo apt-get install cec-utils`
 
 I just had to install the extension via roon-extension-manager and it worked.
 
