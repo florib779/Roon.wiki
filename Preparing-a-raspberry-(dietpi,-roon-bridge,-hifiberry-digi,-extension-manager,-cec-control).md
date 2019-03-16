@@ -42,10 +42,7 @@ Since v0.7.0 of [roon-extension-manager](https://github.com/TheAppgineer/roon-ex
 Here is an example:
 
 1. Login as root
-    1.  `mkdir ~/.RoonExtensions/lib/repos`
-    1.  `cd ~/.RoonExtensions/lib/repos`
-    1.  `touch package.json`
-    1.  `touch repository.json`
+    1.  `mkdir ~/.RoonExtensions/lib/repos && cd ~/.RoonExtensions/lib/repos`
     1.  `nano package.json`
 
 
