@@ -20,8 +20,8 @@ This instructions were tested under the following distributions:
 * [Arch Linux LXDE desktop / Manjaro KDE desktop (32 bit)](#instructions-for-arch-based-distributions)
 * Debian Buster XFCE 4.12 desktop
 * Fedora 27 Gnome desktop
-* [Linux Mint 18.3 Cinnamon desktop (Roon 64 bit)](#instructions-for-ubuntu-based-distributions-roon-64-bit)
-* [Linux Mint 18.3 Cinnamon desktop (Roon 32 bit)](#instructions-for-ubuntu-based-distributions-roon-32-bit)
+* [Ubuntu/Linux Mint 18.3 Cinnamon desktop (Roon 64 bit)](#instructions-for-ubuntu-based-distributions-roon-64-bit)
+* [Ubuntu/Linux Mint 18.3 Cinnamon desktop (Roon 32 bit)](#instructions-for-ubuntu-based-distributions-roon-32-bit)
 * OpenSuse (Roon 32/64 bit)
 
 ## General notes
