@@ -13,7 +13,6 @@ Preparing a raspberry with dietpi as roon endpoint with hifiberry-digi soundcard
     1.  Audio Options
         1.  Soundcard
             1.  hifiberry-digi
-        1.  [PSU noise reduction](https://dietpi.com/phpbb/viewtopic.php?t=1337) : [Enabled]
     1.  Perfomance Options
         1.  Change CPU Governor : powersave
     1.  Language/Regional Options
