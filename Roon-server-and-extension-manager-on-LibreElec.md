@@ -47,7 +47,7 @@ Adjust startup parameters (volume mappings) to your liking.
       -e TZ=Europe/Berlin \
       -v /storage/roon-app:/app \
       -v /storage/roon-data:/data \
-      -v /media/sdc1-usb-SABRENT_SABRENT_/Music_Roon:/music \
+      -v /media/sdb1-usb-SABRENT_SABRENT_/Music_Roon:/music \
       -v /media/Backups/RoonBackups:/backup \
       steefdebruijn/docker-roonserver
     ExecStop=/storage/.kodi/addons/service.system.docker/bin/docker stop %n
