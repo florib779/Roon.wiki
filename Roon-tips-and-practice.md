@@ -45,6 +45,12 @@ As additional functions one can be informed about the appearance of new albums o
   * Formats: FLAC, Hi-Res
 * Hiresaudio
   * Formats: FLAC, Hi-Res
+* HDtracks
+  * Formats: FLAC, Hi-Res, DSD
+  * You will need the download software from jriver
+    1. Download Debian Live Image: https://cdimage.debian.org/debian-cd/current-live/i386/iso-hybrid/
+    2. Download and install deb-file from here: https://yabb.jriver.com/interact/index.php?topic=92748.0
+    3. Before you add your login data you should change the directory in settings, because the Debian Live Image usually has not enough disc space for downloading "bigger" albums.
 * Nuclear Blast
   * Seems to have discontinued the download business.
   * FLAC, Hi-Res
